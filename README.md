@@ -63,3 +63,15 @@ sudo dpkg-divert --add --rename --divert /etc/firefox-esr/policies/policies.json
   sudo dpkg-divert --remove --rename /etc/firefox/policies/policies.json
   sudo dpkg-divert --remove --rename /usr/share/firefox/distribution/policies.json
   ```
+## Quick Install (Automated Script)
+
+Download and run the script directly:
+```bash
+chmod +x unlock-firefox.sh
+./unlock-firefox.sh
+```
+
+To revert back to Parrot OS's default hardened policies at any time:
+```bash
+./unlock-firefox.sh --restore
+```
